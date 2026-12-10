@@ -1,1 +1,21 @@
-{ "cleanUrls": true, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/biofield-tuning",
+      "destination": "/coherency-session",
+      "permanent": true
+    },
+    {
+      "source": "/biofield-tuning.html",
+      "destination": "/coherency-session",
+      "permanent": true
+    },
+    {
+      "source": "/assets/docs/what-to-expect-biofield-tuning.pdf",
+      "destination": "/assets/docs/what-to-expect-coherency-session.pdf",
+      "permanent": true
+    }
+  ]
+}
