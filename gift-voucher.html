@@ -39,19 +39,43 @@
   <p>A gift of calm: Coherency Sessions with Robyn Midgley, in person in Houghton or on Zoom.</p>
 </div></section>
 <section class="block"><div class="wrap-narrow">
-  <p style="font-size:1.05rem">Choose how you&rsquo;d like to pay. One Coherency Session is <strong>R1,780</strong> in South Africa or <strong>US$105</strong> from anywhere else. You can buy more than one on the payment page.</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.6rem 0">
-    <a class="btn btn-teal" style="text-align:center" href="https://pay.yoco.com/r/9Dy6LE" target="_blank" rel="noopener">Pay in rand with Yoco<br><small>R1,780 &middot; South African cards</small></a>
-    <a class="btn btn-teal" style="text-align:center" href="https://buy.stripe.com/5kQ6oIb84gDK09R2YpdMI00" target="_blank" rel="noopener">Pay by card with Stripe<br><small>US$105 &middot; any country</small></a>
-    <a class="btn btn-teal" style="text-align:center" href="https://www.paypal.com/ncp/payment/KC4TSWRJ73RML" target="_blank" rel="noopener">Pay with PayPal<br><small>US$105 &middot; any country</small></a>
+  <div id="gv-paid" hidden><h2 style="font-size:1.9rem;margin-bottom:.5rem">Thank you</h2><p>Your payment is confirmed in a moment, and your gift voucher, in its own design with the code and a version to print, is emailed to you straight away. Bought before 25 December, it comes as a Christmas voucher. Please check your spam folder if it hasn&rsquo;t arrived within a few minutes.</p></div>
+  <h2 style="font-size:1.9rem;margin:0 0 .4rem">Pay in rand</h2>
+  <p style="margin-bottom:1rem">R1,780 a session, or a bundle of 3 to 5 at a saving. Your voucher is emailed to you the moment you pay.</p>
+  <p id="gv-cancelled" class="bf-status err" hidden>The payment didn&rsquo;t go through, so nothing was charged. You can try again below.</p>
+  <form id="gvform" class="book-form" novalidate>
+    <label>How many sessions?
+      <select name="sessions">
+        <option value="1">1 session &middot; R1,780</option>
+        <option value="2">2 sessions &middot; R3,560</option>
+        <option value="3">3 sessions &middot; R4,806 (save 10%)</option>
+        <option value="4">4 sessions &middot; R6,052 (save 15%)</option>
+        <option value="5">5 sessions &middot; R7,120 (save 20%)</option>
+      </select></label>
+    <label>Who is it for?<input name="recipient_name" type="text" placeholder="Their name, printed on the voucher"></label>
+    <label>A message for them (optional)<textarea name="message" rows="3" maxlength="300"></textarea></label>
+    <div class="bf-row">
+      <label>Your name *<input name="buyer_name" type="text" required autocomplete="name"></label>
+      <label>Your email *<input name="buyer_email" type="email" required autocomplete="email" placeholder="The voucher is emailed to you"></label>
+    </div>
+    <label>Your phone<input name="buyer_phone" type="tel" autocomplete="tel"></label>
+    <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn btn-teal" type="submit">Pay securely with Yoco</button>
+    <p id="gv-status" class="bf-status" hidden></p>
+  </form>
+  <div style="margin-top:2.4rem;padding:1.4rem 1.5rem;border:1px solid var(--teal-line);border-radius:14px;background:#fff">
+    <h2 style="font-size:1.6rem;margin:0 0 .4rem">Paying from outside South Africa?</h2>
+    <p style="margin-bottom:1rem">US$105 a session by card or PayPal. Add the name of the person it&rsquo;s for on the payment page.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.8rem">
+      <a class="btn btn-call" href="https://buy.stripe.com/5kQ6oIb84gDK09R2YpdMI00" target="_blank" rel="noopener">Pay by card with Stripe</a>
+      <a class="btn btn-call" href="https://www.paypal.com/ncp/payment/KC4TSWRJ73RML" target="_blank" rel="noopener">Pay with PayPal</a>
+    </div>
   </div>
-  <h2 style="margin-top:2rem">What happens next</h2>
-  <ol>
-    <li>Pay on the secure page. Please add the name of the person the voucher is for.</li>
-    <li>You&rsquo;re emailed the voucher with its code, ready to print or forward: straight away for card payments by Stripe, and within one working day for Yoco and PayPal. Before 25 December it comes as a Christmas voucher.</li>
-    <li>They book at <a href="/book-coherency">handconsultsa.com/book-coherency</a> and enter the code, in person in Houghton or on Zoom.</li>
+  <h2 style="font-size:1.6rem;margin:2.4rem 0 .6rem">What happens next</h2>
+  <ol style="padding-left:1.4rem;line-height:1.8;list-style:decimal">
+    <li>You&rsquo;re emailed a beautiful voucher with their name and code, ready to print or forward: straight away for Yoco and Stripe, and within one working day for PayPal. Bought before 25 December, it comes as a Christmas voucher.</li>
+    <li>They choose a time in Robyn&rsquo;s diary at <a href="/book-coherency">handconsultsa.com/book-coherency</a>, or WhatsApp Josh, Robyn&rsquo;s AI Assistant, on <a href="https://wa.me/27600866121">+27 60 086 6121</a>, who will find a suitable time.</li>
   </ol>
-  <p>Would you like a bundle of 3 to 5 sessions at a saving (10% to 20% off)? WhatsApp <a href="https://wa.me/27836503022">083 650 3022</a> and we&rsquo;ll send you a payment link for it.</p>
   <p style="margin-top:1.4rem;font-size:.92rem;opacity:.85">The voucher is valid for three years, and every session counts towards the <a href="/coherency-rewards">Coherency Reward Program</a>. Coherency Sessions are wellness sessions and are not claimed from medical aid. A booked session needs 24 hours&rsquo; notice to move or cancel; a session missed or cancelled later is used. Questions? WhatsApp 083 650 3022.</p>
 </div></section>
 
@@ -63,5 +87,27 @@
 <script>window.process = { env: {} };</script>
 <script src="https://sidewidget.vercel.app/react-widget-uv.iife.js"></script>
 <script defer src="/assets/nav.js"></script>
+
+<script>
+(function(){
+  var API = "https://forms-robynmidgley.vercel.app/api/vouchers/checkout";
+  var f = document.getElementById('gvform'), s = document.getElementById('gv-status');
+  var q = new URLSearchParams(location.search);
+  if (q.get('paid')) { document.getElementById('gv-paid').hidden = false; f.hidden = true; }
+  if (q.get('cancelled')) document.getElementById('gv-cancelled').hidden = false;
+  function show(t, err){ s.hidden = false; s.textContent = t; s.className = 'bf-status' + (err ? ' err' : ''); }
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var d = {}; new FormData(f).forEach(function(v, k){ d[k] = v; });
+    if (!d.buyer_name.trim()) { show('Please give your name.', true); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.buyer_email.trim())) { show('Please give a valid email address: the voucher is sent there.', true); return; }
+    var b = f.querySelector('button'); b.disabled = true; b.textContent = 'Opening secure payment\u2026';
+    fetch(API, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(d) })
+      .then(function(r){ return r.json(); })
+      .then(function(j){ if (j.redirectUrl) { location.href = j.redirectUrl; return; } b.disabled = false; b.textContent = 'Pay securely with Yoco'; show(j.error || 'Something went wrong. Please try again.', true); })
+      .catch(function(){ b.disabled = false; b.textContent = 'Pay securely with Yoco'; show('Could not reach the practice. Please try again, or WhatsApp 083 650 3022.', true); });
+  });
+})();
+</script>
 
 </body></html>
