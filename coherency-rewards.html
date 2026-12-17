@@ -38,34 +38,97 @@
   <h1>Your <em>Coherency Reward Card</em></h1>
   <p>Every Coherency Session counts. Join free, keep everything in one place, and be thanked for coming back.</p>
 </div></section>
-<section class="block"><div class="wrap-narrow">
-  <p class="lead">A Coherency Session with Robyn Midgley brings together light, sound and vibration, in person at Houghton Medical Suites or on Zoom. The body may need about three sessions to respond, so the Reward Program makes it easy to keep going.</p>
-  <h2>What members get</h2>
-  <ul style="line-height:1.8;padding-left:1.2rem">
-    <li><strong>Your own Reward Card</strong>: your sessions, a button to book the next one, your guides to download, and answers to the questions people ask.</li>
-    <li><strong>A 5-session badge and 10% off your 6th session.</strong> We add up the sessions you attend, whether or not you buy a bundle.</li>
-    <li><strong>Bundles:</strong> pay upfront and save 10% on 3 sessions, 15% on 4 and 20% on 5 or more.</li>
-    <li><strong>Gift vouchers</strong> for a single session or a bundle, for someone you care about.</li>
-    <li><strong>Greetings</strong> on your birthday, at Christmas and at New Year, if you would like them.</li>
-  </ul>
-  <h2>How to join</h2>
-  <ol style="line-height:1.8;padding-left:1.2rem">
-    <li>Complete the short Coherency client form. It takes about three minutes, and your card link is emailed to you.</li>
-    <li>Complete the Coherency consent form before your first session.</li>
-    <li>Book your session.</li>
-  </ol>
-  <p style="display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0">
-    <a class="btn btn-teal" href="https://forms-robynmidgley.vercel.app/f/coherency-client-form">Join the Reward Program</a>
-    <a class="btn btn-teal" href="/book-coherency">Book a Coherency Session</a>
-    <a class="btn btn-teal" href="/gift-voucher">Give a gift voucher</a>
-  </p>
-  <h2>Good to know</h2>
-  <ul style="line-height:1.8;padding-left:1.2rem">
-    <li>A session is R1,780 for an hour. Coherency Sessions are wellness sessions: they are not medical treatment and are not claimed from medical aid.</li>
-    <li>Please give at least 24 hours&rsquo; notice to move or cancel. A session missed or cancelled with less notice is forfeited.</li>
-    <li>Questions? <a href="https://wa.me/27836503022" target="_blank" rel="noopener">WhatsApp 083 650 3022</a> or read <a href="/coherency-session">what to expect at your session</a>.</li>
-  </ul>
+<style>
+.cr{--navy:#0D1B2A}
+.cr-sec{padding:4.2rem 0}
+.cr-sec.alt{background:var(--cream-2)}
+.cr h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin:.4rem 0 1.4rem}
+.cr h2 em{font-style:italic;color:var(--teal)}
+.cr h3{font-size:1.45rem;margin:0 0 .45rem}
+.cr .lead{font-size:1.15rem;line-height:1.75;max-width:760px}
+.cr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.4rem}
+.cr-stat{background:#fff;border:1px solid var(--teal-line);border-radius:14px;padding:1.5rem 1.4rem;text-align:center}
+.cr-stat b{display:block;font-family:var(--serif);font-size:3.4rem;font-weight:500;line-height:1;color:var(--teal)}
+.cr-stat span{display:block;margin-top:.5rem;font-size:.95rem;color:var(--ink-soft)}
+.cr-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+@media(max-width:1100px){.cr-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cr-grid{grid-template-columns:1fr}}
+.cr-card{background:#fff;border:1px solid var(--teal-line);border-radius:14px;padding:1.6rem 1.5rem}
+.cr-card .ic{width:44px;height:44px;border-radius:50%;background:var(--teal-soft);display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:.9rem}
+.cr-card p{color:var(--ink-soft);font-size:.98rem;line-height:1.65}
+.cr-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.cr-step{position:relative;background:#fff;border:1px solid var(--teal-line);border-radius:14px;padding:1.7rem 1.5rem 1.5rem;display:flex;flex-direction:column}
+.cr-step:before{counter-increment:s;content:counter(s);width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-size:1.3rem;display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+.cr-step p{color:var(--ink-soft);font-size:.98rem;line-height:1.65;flex:1}
+.cr-step a{margin-top:1rem;font-weight:500;text-decoration:none}
+.cr-band{background:var(--navy);color:#fff;border-radius:18px;padding:2.6rem 2rem;text-align:center}
+.cr-band h2{color:#fff;margin-top:0}
+.cr-band p{color:#d9e0e6;max-width:620px;margin:0 auto 1.6rem}
+.cr-band .btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.cr-band .btn-call{color:#fff;border-color:#fff}
+.cr-band .btn-call:hover{background:#fff;color:var(--navy)}
+.cr-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.cr-note{border-left:3px solid var(--teal);padding:.3rem 0 .3rem 1rem;font-size:.97rem;color:var(--ink-soft);line-height:1.65}
+.cr-note b{display:block;color:var(--ink);font-weight:600;margin-bottom:.2rem}
+@media(max-width:760px){.cr-stats,.cr-steps{grid-template-columns:1fr}.cr-sec{padding:3rem 0}.cr-band{padding:2rem 1.2rem}}
+</style>
+<div class="cr">
+<section class="cr-sec"><div class="wrap">
+  <p class="eyebrow">Every session counts</p>
+  <h2>Keep going, and be <em>thanked</em> for it</h2>
+  <p class="lead">A Coherency Session with Robyn Midgley brings together light, sound and vibration, in person at Houghton Medical Suites or on Zoom. The body may need about three sessions to respond, so the Reward Program makes it easy to keep going. Joining is free, and everyone benefits, whether or not you buy a bundle.</p>
+  <div class="cr-stats">
+    <div class="cr-stat"><b>5</b><span>sessions earns your badge</span></div>
+    <div class="cr-stat"><b>10%</b><span>off your 6th session, taken off automatically</span></div>
+    <div class="cr-stat"><b>20%</b><span>saved on a bundle of five, paid upfront</span></div>
+  </div>
 </div></section>
+
+<section class="cr-sec alt"><div class="wrap">
+  <p class="eyebrow">What members get</p>
+  <h2>Your own <em>Reward Card</em></h2>
+  <div class="cr-grid">
+    <div class="cr-card"><div class="ic">&#9673;</div><h3>Your card</h3><p>Your sessions in one place, a button to book the next one, your guides to download, and answers to the questions people ask.</p></div>
+    <div class="cr-card"><div class="ic">&#127941;</div><h3>A 5-session badge</h3><p>We add up the sessions you attend. After your fifth you receive a badge, and your sixth session is 10% off.</p></div>
+    <div class="cr-card"><div class="ic">&#10022;</div><h3>Bundles</h3><p>Pay upfront and save 10% on 3 sessions, 15% on 4 and 20% on 5 or more.</p></div>
+    <div class="cr-card"><div class="ic">&#127873;</div><h3>Gift vouchers</h3><p>Give a session to someone you care about, with a beautiful voucher in their name. <a href="/gift-voucher">Give a voucher</a></p></div>
+    <div class="cr-card"><div class="ic">&#9993;</div><h3>Greetings</h3><p>A note on your birthday, at Christmas and at New Year, if you would like them.</p></div>
+  </div>
+</div></section>
+
+<section class="cr-sec"><div class="wrap">
+  <p class="eyebrow">How to join</p>
+  <h2>Three simple <em>steps</em></h2>
+  <div class="cr-steps">
+    <div class="cr-step"><h3>Complete the client form</h3><p>It takes about three minutes, and your personal card link is emailed to you.</p><a href="https://forms-robynmidgley.vercel.app/f/coherency-client-form">Open the client form &rarr;</a></div>
+    <div class="cr-step"><h3>Sign the consent form</h3><p>The Coherency consent form, completed before your first session. The link is in your email and on your card.</p><a href="/coherency-session">What to expect &rarr;</a></div>
+    <div class="cr-step"><h3>Book your session</h3><p>Choose a time in Robyn&rsquo;s diary, in person or on Zoom, or WhatsApp Josh, Robyn&rsquo;s AI Assistant, to find one.</p><a href="/book-coherency">Book a session &rarr;</a></div>
+  </div>
+</div></section>
+
+<section class="cr-sec" style="padding-top:0"><div class="wrap">
+  <div class="cr-band">
+    <h2>Begin your <em style="color:#73c3cd">Coherency</em> journey</h2>
+    <p>Join free today, book your first session, or give a session as a gift.</p>
+    <div class="btns">
+      <a class="btn btn-teal" href="https://forms-robynmidgley.vercel.app/f/coherency-client-form">Join the Reward Program</a>
+      <a class="btn btn-call" href="/book-coherency">Book a Coherency Session</a>
+      <a class="btn btn-call" href="/gift-voucher">Give a gift voucher</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="cr-sec alt"><div class="wrap">
+  <p class="eyebrow">Good to know</p>
+  <h2>Before you <em>book</em></h2>
+  <div class="cr-notes">
+    <div class="cr-note"><b>Fee</b>R1,780 for an hour-long session.</div>
+    <div class="cr-note"><b>Wellness, not medical</b>Coherency Sessions are not medical treatment and are not claimed from medical aid.</div>
+    <div class="cr-note"><b>24 hours&rsquo; notice</b>Please give at least 24 hours&rsquo; notice to move or cancel. A session missed or cancelled with less notice is forfeited.</div>
+    <div class="cr-note"><b>Questions?</b><a href="https://wa.me/27836503022" target="_blank" rel="noopener">WhatsApp 083 650 3022</a>, or read <a href="/coherency-session">what to expect</a>.</div>
+  </div>
+</div></section>
+</div>
 
 <footer><div class="wrap"><div class="foot-grid">
 <div><a class="logo" href="/"><span class="l1">HAND CONSULT SA</span></a><p style="margin-top:1rem; max-width:320px;">Specialist hand and upper limb therapy in Houghton, Johannesburg. Expert, holistic, evidence-based care led by Robyn Midgley.</p><div class="foot-social"><a href="https://www.facebook.com/handconsultSA/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.6-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg></a><a href="https://www.instagram.com/handconsult_sa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2a3.8 3.8 0 0 1-.9 1.4c-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.8 3.8 0 0 1-1.4-.9 3.8 3.8 0 0 1-.9-1.4c-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 2.9a6.9 6.9 0 1 0 0 13.8 6.9 6.9 0 0 0 0-13.8zm0 11.4a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm8.8-11.7a1.6 1.6 0 1 1-3.2 0 1.6 1.6 0 0 1 3.2 0z"/></svg></a><a href="https://www.youtube.com/channel/UCc56XkhepfNyYuXjYl6IG8Q" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></a><a href="https://www.linkedin.com/company/18242043/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.2V9h3.4v1.6h.1a3.7 3.7 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg></a></div></div>
