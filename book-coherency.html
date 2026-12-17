@@ -45,7 +45,7 @@
     <li>In person at Houghton Medical Suites, or virtual on Zoom.</li>
     <li>Your body may need about three sessions to respond. Bundles paid upfront save 10% on 3 sessions, 15% on 4 and 20% on 5 or more: ask Robyn.</li>
     <li>Please give at least 24 hours&rsquo; notice to move or cancel. A session missed or cancelled with less notice is forfeited.</li>
-    <li>Giving it as a gift? <a href="https://forms-robynmidgley.vercel.app/vouchers">Buy a gift voucher</a>.</li>
+    <li>Giving it as a gift? <a href="/gift-voucher">Buy a gift voucher</a>.</li>
   </ul>
   <form id="bookform" class="book-form" novalidate>
     <div class="bf-row">
@@ -120,6 +120,9 @@
   var LEADS = "https://forms-robynmidgley.vercel.app/api/leads/website";
   var API = "https://forms-robynmidgley.vercel.app/api/booking/";
   var f = document.getElementById('bookform');
+  // From a gift voucher email: /book-coherency?voucher=HTC-XXXX-XXXX
+  var vq = new URLSearchParams(location.search).get('voucher');
+  if (f && vq) f.voucher.value = vq.slice(0, 20);
   var s = document.getElementById('bf-status');
   if(!f) return;
   function show(msg, isErr){ s.hidden=false; s.textContent=msg; s.className='bf-status'+(isErr?' err':''); }
