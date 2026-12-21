@@ -229,16 +229,20 @@ footer a:hover { color: #fff; }
 .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .25s, opacity .2s; }
 .nav-toggle span + span { margin-top: 5px; }
 
-@media (max-width: 900px) {
+/* The menu has 11 links: below 1280px it folds into the hamburger. */
+@media (max-width: 1279px) {
   .nav-inner { position: relative; }
   .nav-toggle { display: block; }
   .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--cream); border-bottom: 1px solid var(--cream-2); padding: 0.4rem 1.6rem 1rem; box-shadow: 0 14px 26px rgba(0,0,0,0.07); }
-  .nav-links.open { display: flex; }
+  .nav-links.open { display: flex; max-height: calc(100vh - 80px); overflow-y: auto; }
   .nav-links a { padding: 0.85rem 0; font-size: 1rem; border-bottom: 1px solid var(--cream-2); }
   .nav-links a.nav-cta { margin-top: 0.7rem; border-bottom: 0; text-align: center; }
   .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .nav-toggle.open span:nth-child(2) { opacity: 0; }
   .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
+
+@media (max-width: 900px) {
   .topbar { display: none; }
   .hero h1 { font-size: 2.6rem; }
   .page-hero h1 { font-size: 2.1rem; }
@@ -299,3 +303,30 @@ a, .eyebrow, .intro .eyebrow, .logo .l2, h2.title em, .intro .quote cite,
 .book-form .bf-status { margin-top: 1.4rem; font-size: 0.98rem; color: var(--teal-dark); }
 .book-form .bf-status.err { color: var(--coral-press); }
 @media (max-width: 700px) { .book-form .bf-row { grid-template-columns: 1fr; } }
+
+/* Room for 11 menu links on one line (21 Dec 2026) */
+@media (min-width: 1280px) {
+  .nav-inner { max-width: 1360px; }
+  .nav-links { gap: 0.78rem; }
+  .nav-links a { font-size: 0.75rem; letter-spacing: 0; white-space: nowrap; }
+  .nav-links a.nav-cta { padding: 0.55rem 0.95rem; }
+  .logo { flex-shrink: 0; margin-right: 1.2rem; }
+  .nav-inner .logo .l1 { font-size: 1.5rem; }
+  .logo .l1, .logo .l2 { white-space: nowrap; }
+  .nav-inner .logo .l2 { letter-spacing: 0.17em; }
+}
+@media (min-width: 1400px) {
+  .nav-links { gap: 1.1rem; }
+  .nav-links a { font-size: 0.8rem; }
+}
+
+/* Homepage: Coherency Sessions */
+.coh { background: var(--cream-2); }
+.coh-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 4rem; align-items: center; }
+.coh-grid p { color: var(--ink-soft); margin-bottom: 1rem; }
+.coh-grid p.eyebrow { color: var(--teal); }
+.coh-btns { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
+.coh-more { display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; font-size: 0.95rem; }
+.coh-art { background: var(--navy); border-radius: 14px; padding: 2.4rem; }
+.coh-art svg { display: block; width: 100%; max-width: 320px; margin: 0 auto; }
+@media (max-width: 900px) { .coh-grid { grid-template-columns: 1fr; gap: 2.2rem; } .coh-art svg { max-width: 220px; } }
