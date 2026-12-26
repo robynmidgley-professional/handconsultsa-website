@@ -123,8 +123,14 @@
     var d = el('div', 'jc-card' + (c.kind === 'booked' ? ' ok' : ''));
     var where = c.virtual ? 'Virtual consultation on Zoom' : 'Houghton Medical Suites';
     d.appendChild(el('b', '', c.when));
-    if (c.kind === 'pay') {
-      d.appendChild(el('p', '', where + '. Held for 15 minutes. The R500 deposit comes off your R1,780 fee. With 24 hours’ notice it can be moved or refunded; with less notice, or if you don’t arrive, the full fee applies.'));
+    if (c.kind === 'pay' && c.full) {
+      var amt = 'R' + String(c.amount).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      d.appendChild(el('p', '', where + '. Held for 15 minutes. It is booked once your payment of ' + amt + ' comes through, and the Zoom link is in your confirmation email. With 24 hours’ notice it can be moved.'));
+      var f = el('a', 'jc-pay', 'Pay ' + amt + ' securely');
+      f.href = c.url;
+      d.appendChild(f);
+    } else if (c.kind === 'pay') {
+      d.appendChild(el('p', '', where + '. Held for 15 minutes. The R500 deposit comes off your consultation fee. With 24 hours’ notice it can be moved or refunded; with less notice, or if you don’t arrive, the full fee applies.'));
       var a = el('a', 'jc-pay', 'Pay R500 deposit securely');
       a.href = c.url;
       d.appendChild(a);

@@ -41,16 +41,16 @@
 <section class="block"><div class="wrap-narrow">
   <div id="gv-paid" hidden><h2 style="font-size:1.9rem;margin-bottom:.5rem">Thank you</h2><p>Your payment is confirmed in a moment, and your gift voucher, in its own design with the code and a version to print, is emailed to you straight away. Bought before 25 December, it comes as a Christmas voucher. Please check your spam folder if it hasn&rsquo;t arrived within a few minutes.</p></div>
   <h2 style="font-size:1.9rem;margin:0 0 .4rem">Pay in rand</h2>
-  <p style="margin-bottom:1rem">R1,780 a session, or a bundle of 3 to 5 at a saving. Your voucher is emailed to you the moment you pay.</p>
+  <p style="margin-bottom:1rem"><span data-new-fee="R1,880">R1,780</span> a session, or a bundle of 3 to 5 at a saving. Your voucher is emailed to you the moment you pay.</p>
   <p id="gv-cancelled" class="bf-status err" hidden>The payment didn&rsquo;t go through, so nothing was charged. You can try again below.</p>
   <form id="gvform" class="book-form" novalidate>
     <label>How many sessions?
       <select name="sessions">
-        <option value="1">1 session &middot; R1,780</option>
+        <option value="1" data-new-fee="1 session · R1,880">1 session &middot; R1,780</option>
         <option value="2">2 sessions &middot; R3,560</option>
-        <option value="3">3 sessions &middot; R4,806 (save 10%)</option>
-        <option value="4">4 sessions &middot; R6,052 (save 15%)</option>
-        <option value="5">5 sessions &middot; R7,120 (save 20%)</option>
+        <option value="3" data-new-fee="3 sessions · R5,076 (save 10%)">3 sessions &middot; R4,806 (save 10%)</option>
+        <option value="4" data-new-fee="4 sessions · R6,392 (save 15%)">4 sessions &middot; R6,052 (save 15%)</option>
+        <option value="5" data-new-fee="5 sessions · R7,520 (save 20%)">5 sessions &middot; R7,120 (save 20%)</option>
       </select></label>
     <label>Who is it for?<input name="recipient_name" type="text" placeholder="Their name, printed on the voucher"></label>
     <label>A message for them (optional)<textarea name="message" rows="3" maxlength="300"></textarea></label>
@@ -110,4 +110,5 @@
 })();
 </script>
 
+<script src="/assets/fees.js"></script>
 </body></html>
