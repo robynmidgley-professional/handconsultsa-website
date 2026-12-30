@@ -41,7 +41,7 @@
 <section class="block"><div class="wrap-narrow">
   <p class="lead">Leave your details, then choose a time that suits you. Prefer to chat now? <a href="https://wa.me/27600866121" target="_blank" rel="noopener">Get in touch on WhatsApp</a>.</p>
   <ul class="coh-facts" style="margin:0 0 1.6rem;padding-left:1.2rem;line-height:1.7">
-    <li><strong><span data-new-fee="R1,880">R1,780 (R1,880 from 12 January 2027)</span></strong> for a 60-minute session, paid at booking or with a gift voucher. Coherency Sessions are wellness sessions and are not claimed from medical aid.</li>
+    <li><strong><span data-new-fee="R1,880">R1,780 (R1,880 from 1 January 2027)</span></strong> for a 60-minute session, paid at booking or with a gift voucher. Coherency Sessions are wellness sessions and are not claimed from medical aid.</li>
     <li>In person at Houghton Medical Suites, or virtual on Zoom.</li>
     <li>Your body may need about three sessions to respond. Bundles paid upfront save 10% on 3 sessions, 15% on 4 and 20% on 5 or more: ask Robyn.</li>
     <li>Please give at least 24 hours&rsquo; notice to move or cancel. A session missed or cancelled with less notice is forfeited.</li>
@@ -128,7 +128,7 @@
   function show(msg, isErr){ s.hidden=false; s.textContent=msg; s.className='bf-status'+(isErr?' err':''); }
   var ZA = 'Africa/Johannesburg';
   var TYPES = [
-    { key:'coherency', label:'Coherency Session', sub:'Wellness session \u00b7 1 hour \u00b7 ' + (new Date(Date.now() + 72e5).toISOString().slice(0, 10) >= '2027-01-12' ? 'R1,880' : 'R1,780 (R1,880 from 12 Jan)'), minutes:60 }
+    { key:'coherency', label:'Coherency Session', sub:'Wellness session \u00b7 1 hour \u00b7 ' + (new Date(Date.now() + 72e5).toISOString().slice(0, 10) >= '2027-01-01' ? 'R1,880' : 'R1,780 (R1,880 from 1 Jan)'), minutes:60 }
   ];
   var MODES = [
     { key:false, label:'In person', sub:'Houghton Medical Suites, Johannesburg' },
